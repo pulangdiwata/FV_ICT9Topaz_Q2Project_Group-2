@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2 Project page 3 </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+
+      nav {
+        background-color: rgb(30, 59, 138);
+        padding: 12px;
+      }
+
+      body{
+            background-image: url('https://img.magnific.com/free-vector/butterflies-moths-fluttering-flowers-vintage-illustration-vector-remix-from-original-artwork_53876-136087.jpg?semt=ais_hybrid&w=740&q=80');
+            background-size: cover;
+            min-height: 100vh;
+            margin: 0;
+      }
+    
+    .header-title {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            color: white;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+            margin-bottom: 8px;
+        }
+
+    .header-title h1 {
+      background-color:rgb(228, 238, 247);
+            color: black;
+            background-position: center;
+            font-size: 30px;
+           
+    }
+     .subtitle {
+            color: white;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            text-align: center;
+     }
+
+    section{
+          display:block;
+          margin: 20px auto;
+          width: 800px;
+          max-width: 95%;
+          padding: 15px;
+          background-color: white;
+          box-shadow: 0px 3px 10px black;
+          text-indent:  5px;
+          text-align: left; 
+          font-weight: 630;
+          
+    }
+
+    .form-container {
+      background-color: #ffffff;
+      padding: 20px;
+      width: 100%;
+      box-sizing: border-box;
+      margin-bottom: 30px;
+
+    }
+
+    .nav-link {
+     color: white;
+    }
+
+    .nav-link.active-link {
+     color: #6995c8;
+    }
+
+    .footer {
+     padding: 15px;
+     background-color:  rgb(30, 59, 138);
+     color: white;
+     text-align: center;
+     font-size: large;
+     margin-top: 30px;
+    }  
+
+    .main-wrapper {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 15px;
+    }
+     </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="javascript:void(0)"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNVOtEWCqe7oIN-uTqiT7zfKFgwz3sUiaIV1J20B80bg&s=10" alt="Obmc Logo" class="rounded-circle" style="height: 60px; width: 60px;"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Enroll</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact us</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="text" placeholder="Search">
+        <button class="btn btn-dark" type="button">Search</button>
+      </form>
+    </div>
+  </div>
+  </nav>
+
+<div class="container-fluid">
+      <div class="row justify-content-center">
+        <h1 class="text-center">Enrollment Form</h1>
+         </div>
+    </div>
+    
+    <section id="contact" class="section">
+      <div class="contact-card">
+        <form action="#" method="POST">
+          
+          <div class="form-container">    
+             <div class="input-group">
+                  <div>
+                    <h4> Student Enrollment Form</h4>
+                  </div>
+                  <div class="row g-2 mb-2">
+                  <div class="col-md-6">
+                <label for="fullname">First Name</label>
+                <br>
+                <input type="text" id="firstname" placeholder="Enter your first name" style="padding-right: 75px;"> 
+                  </div>
+
+                  <div class="col-md-4">
+                <label for="email">Last Name</label>
+                <br>
+                <input type="text" id="lastname" placeholder="Enter your last name" style="padding-right: 75px;">
+                  </div>
+              
+                
+                <div class="row  g-2 mb-2">
+                  <div class="col-md-4">
+                    <label for="subject" class="left-aligned"> Birth date</label>
+                    <br>
+                    <input type="email" id="subject" class="input-field" placeholder="Enter your birth date" style="padding-right: 10px;">
+                  </div>
+                
+                  <div class="col-md-4">
+                    <label for="subject" class="left-aligned"> Gender</label>
+                    <br>
+                     <select id="gender" name="gender" style="padding-right: 98px;">
+                       <option value="gender">Select</option>
+                       <option value="gender">Boy</option>
+                       <option value="gender">Girl</option>
+                     </select>
+                  </div>
+
+                  <div class="col-md-4">
+                    <label for="subject" class="left-aligned"> Grade Level</label>
+                    <br>
+                     <select id="grade level" name="grade level" style="padding-right: 95px;">
+                       <option value="grade level">Select</option>
+                       <option value="grade level">Grade 7</option>
+                       <option value="grade level">Grade 8</option>
+                       <option value="grade level">Grade 9</option>
+                       <option value="grade level">Grade 10</option>
+                     </select>
+                  </div>
+                    <h4> Contact Details</h4>
+                     <div>
+                      <label for="email">Email Adress</label>
+                      <br>
+                      <input type="email" id="email" class="input-field" placeholder="Enter your email" style="padding-right: 75px;">
+                     </div>
+
+                     <div>
+                      <label for="contact number">Contact Number</label>
+                      <br>
+                      <input type="contect number" id="contact number" class="input-field" placeholder="Enter your number" style="padding-right: 75px;">
+                     </div>
+
+                   <div class="row g-3 mb-5">
+                    <div class="col-md-5">
+                       <label for="message">Message</label>
+                          <textarea id="review" name="review" cols="40" rows="4" style="padding-right: 75px; padding-bottom: 20px;" placeholder="Type your message here"></textarea>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label><input type="checkbox" style="font-size: large;"> I confirm this information is complete</label>
+                  </div>
+
+                <div class="text-center">
+                <button type="button" class="btn btn-primary" class="center">Submit Enrollment</button>
+                </div>
+                </div>
+               </div>
+              </div>
+            </div>
+        </form>
+      </div>
+    </section>
+<header>
+       <div class="footer">
+         <p>@2026 O.B. Montessori Center Student Enrollment Page</p>
+        </div>
+</header>
+
+<script>
+  const links = document.querySelectorAll(".nav-link");
+
+  links.forEach((link) => {
+    link.addEventListener("click", () => {
+      links.forEach((item) => item.classList.remove("active-link"));
+      link.classList.add("active-link");
+    });
+  });
+</script>
+</body>
+</html>
