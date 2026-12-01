@@ -3,8 +3,234 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Q2 Project</title>
+    <title>Q2 Project page 3 </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
 
-    <h1>Contact Us</h1>
+      nav {
+        background-color:  #3f467a;
+        padding: 12px;
+      }
+
+      body{
+            background-image: url('https://img.magnific.com/premium-vector/modern-futuristic-technology-circuit-background-design_1280668-3071.jpg?semt=ais_hybrid&w=740&q=80');
+            background-size: cover;
+            min-height: 100vh;
+            margin: 0;
+      }
+    
+    .header-title {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            color: white;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+            margin-bottom: 8px;
+        }
+
+    .header-title h1 {
+      background-color:rgb(228, 238, 247);
+            color: black;
+            background-position: center;
+            font-size: 30px;
+           
+    }
+     .subtitle {
+            color: white;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            text-align: center;
+     }
+
+    section{
+          display:block;
+          margin: 20px auto;
+          width: 800px;
+          max-width: 95%;
+          padding: 15px;
+          background-color: rgba(223, 222, 238, 0.466);
+          text-indent:  5px;
+          text-align: left; 
+          font-weight: 630;
+          
+    }
+
+    ul li a {
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+
+   ul li a:hover {
+     background-color: #111111;
+    }
+
+    .nav-link {
+     color: white;
+    }
+
+    #programs h2 {
+    background-color: #3f467a;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    width: 95%;
+    margin: auto;
+   }
+
+  
+    .center-left-text {
+      text-align: left;
+      font-size: 32px;
+            color: black;
+            box-shadow: 10px 10px 5px black ;
+            height: 430px;
+    }
+
+      .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    
+    .submit-btn {
+      color: white;
+      text-align: center;
+      padding: 10px;
+      border-radius: 5px;
+      width: 95%;
+      margin: auto;
+    }
+
+    .footer {
+     padding: 15px;
+     background-color:   #3f467a;
+     color: white;
+     text-align: center;
+     font-size: large;
+     margin-bottom: 30px;
+    }  
+
+    .main-wrapper {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 15px;
+    }
+     </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-muted">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNVOtEWCqe7oIN-uTqiT7zfKFgwz3sUiaIV1J20B80bg&s=10" alt="Obmc Logo" class="rounded-circle" style="height: 60px; width: 60px;"></a>
+     <ul class="navbar-nav me-auto">
+     <li>
+      <a href="default.asp">Home</a>
+    </li>
+     <li>
+      <a href="news.asp">About</a>
+    </li>
+     <li>
+      <a href="contact.asp">Enroll</a>
+    </li>
+     <li>
+      <a href="about.asp">Contact Us</a>
+    </li>
+     </ul>
+   
+      
+
+      <form class="d-flex">
+        <input class="form-control me-2" type="text" placeholder="Search">
+        <button class="btn btn-primary" type="button">Search</button>
+      </form>
+    </div>
+  </div>
+  </nav>
+
+<div class="container-fluid">
+      <div class="row justify-content-center">
+        <h1 class="text-center display-5 fw-bold text-primary">Get In Touch With Us Now</h1>
+        <p style="text-align: center; font-size: 20px;">Have a problem or question? Reach us out here!</p>
+         </div>
+</div>
+    
+  <div id="programs">
+     <h2>CONTACT FORM</h2>
+  </div>
+
+
+    <section id="contact" class="section">
+      
+      <div class="contact-card">
+        <form action="#" method="POST">
+          
+          <div class="form-container">    
+             <div class="input-group">
+
+              <div class="container mt-3">
+               <form>
+                 <div class="row">
+                   <div class="col">
+                     <label for="name">First name:</label>
+                     <input type="name" class="form-control" id="name" placeholder="Enter your firstname" style="padding-right: 37px;" name="firstname">
+                   </div>
+                   <div class="col">
+                     <label for="name">Last name:</label>
+                     <input type="name" class="form-control" id="name" placeholder="Enter your lastname" style="padding-right: 37px;" name="lastname">
+                   </div>
+                  </div>
+               </form>
+
+              <div class="container mt-3">
+               <form>
+                 <div class="row">
+                   <div class="col">
+                     <label for="email">Email adress:</label>
+                     <input type="email" class="form-control" id="email" placeholder="Enter your email" style="padding-right: 37px;" name="email">
+                   </div>
+                   <div class="col">
+                     <label for="pwd">Password:</label>
+                     <input type="pwd" class="form-control" id="pwd" placeholder="Enter your password" style="padding-right: 37px;" name="pwd">
+                   </div>
+                  </div>
+               </form>
+
+                <div class="container mt-3">
+                 <form>
+                  <div class="row">
+                     <label for="message">Message</label>
+                     <textarea id="review" name="review" cols="40" rows="4" placeholder="Type your message here"></textarea>
+                     </div>
+                  </div>
+                 </form>
+                </div>
+
+                <br><br>
+
+                
+                  <input type="submit" id="submit" name="submit" value="Submit" class="btn btn-primary submit-btn"></button>
+              
+
+              </div>
+           </div>
+        </form>
+      </div>
+    </section>
+          
+<header>
+       <div class="footer">
+         <p>@2026 O.B. Montessori Center Contact Page</p>
+        </div>
+</header>
+</body>
+</html>
     
 
